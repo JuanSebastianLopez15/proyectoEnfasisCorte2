@@ -504,5 +504,38 @@
     "performance": 76,
     "status": "ok",
     "error": null
+  },
+  {
+    "url": "https://www.autonoma.edu.co/biblioteca-uam",
+    "screenEmulation": "Moto G (412x823)",
+    "timestamp": "2026-11-26T12:13:56.423Z",
+    "firstContentfulPaint": null,
+    "largestContentfulPaint": null,
+    "speedIndex": null,
+    "performance": null,
+    "status": "error",
+    "error": "`cy.visit()` failed trying to load:\n\nhttps://www.autonoma.edu.co/biblioteca-uam\n\nWe attempted to make an http request to this URL but the request failed without a response.\n\nWe received this error at the network level:\n\n  > Error: ESOCKETTIMEDOUT\n\nCommon situations why this would fail:\n  - you don't have internet access\n  - you forgot to run / boot your web server\n  - your web server isn't accessible\n  - you have weird network configuration settings on your computer"
+  },
+  {
+    "url": "https://www.autonoma.edu.co/proyeccion/paz-y-competitividad",
+    "screenEmulation": "Moto G (412x823)",
+    "timestamp": "2026-11-26T12:14:15.109Z",
+    "firstContentfulPaint": 1122,
+    "largestContentfulPaint": null,
+    "speedIndex": 1668,
+    "performance": null,
+    "status": "error",
+    "error": "Lighthouse no pudo calcular LCP o el puntaje de performance"
+  },
+  {
+    "url": "https://www.autonoma.edu.co/vivauam",
+    "screenEmulation": "Moto G (412x823)",
+    "timestamp": "2026-11-26T12:14:29.870Z",
+    "firstContentfulPaint": 1032,
+    "largestContentfulPaint": 1213,
+    "speedIndex": 1545,
+    "performance": 86,
+    "status": "ok",
+    "error": null
   }
 ]
